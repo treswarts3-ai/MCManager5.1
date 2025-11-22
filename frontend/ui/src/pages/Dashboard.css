@@ -1,0 +1,41 @@
+.dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.card {
+  background: #161b22;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 0 15px #00000033;
+  transition: 0.15s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  background: #1f2630;
+}
+
+.card h3 {
+  margin: 0 0 10px;
+  color: #58a6ff;
+}
+
+.card p {
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.system-info {
+  background: #161b22;
+  padding: 25px;
+  border-radius: 12px;
+}

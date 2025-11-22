@@ -1,0 +1,31 @@
+# Dependencies
+frontend/electron/node_modules/
+frontend/ui/node_modules/
+
+# Build output
+frontend/electron/dist/
+frontend/electron/out/
+frontend/ui/dist/
+frontend/ui/out/
+frontend/ui/.vite/
+frontend/electron/.vite/
+frontend/ui/.parcel-cache/
+frontend/electron/.parcel-cache/
+
+# Environment and logs
+.env
+.env.*
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Python artifacts
+__pycache__/
+*.pyc
+
+# Editor/OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

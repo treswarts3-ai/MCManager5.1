@@ -1,0 +1,40 @@
+.servers-container {
+  padding: 20px;
+}
+
+.servers-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.server-card {
+  background: #161b22;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px #00000044;
+}
+
+.server-card h3 {
+  margin: 0 0 10px;
+}
+
+.server-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.server-buttons button {
+  padding: 8px 14px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  color: white;
+  font-weight: 600;
+}
+
+.start { background: #2ea043; }
+.stop { background: #d73a49; }
+.open { background: #1f6feb; }
+.delete { background: #8b0000; }
